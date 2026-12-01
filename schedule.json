@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "entries": [
+    {"week": 1, "day": 1, "time": "08:00", "type": "урок", "musical": false, "enabled": true, "comment": "1-й урок"},
+    {"week": 1, "day": 1, "time": "08:45", "type": "перемена", "musical": true, "enabled": true, "comment": "музыкальная перемена"},
+    {"week": 1, "day": 1, "time": "09:00", "type": "урок", "musical": false, "enabled": true, "comment": "2-й урок"},
+    {"week": 1, "day": 1, "time": "09:45", "type": "перемена", "musical": false, "enabled": true, "comment": ""},
+    {"week": 1, "day": 1, "time": "10:00", "type": "урок", "musical": false, "enabled": true, "comment": "3-й урок"}
+  ]
+}

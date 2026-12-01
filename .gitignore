@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/vlc_tmp/
+build/py_tmp/
+build/python/
+build/frozen_sim/
+dist/
+*.spec.bak
+core
+core.*
